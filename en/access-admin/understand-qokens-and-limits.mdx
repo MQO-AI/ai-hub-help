@@ -5,6 +5,40 @@ description: "Review usage and understand your organisation's soft and hard limi
 
 Qokens measure usage of the A.I. Hub's tools, helping you review usage against your organisation's limits. Open **Dashboard → Site Management → Qokens** to see the current cycle.
 
+## Chat model usage
+
+When using **Sol**, select **Astra** beside **Send**. On narrow layouts, the label may be hidden. Look for the graduation cap with a plus. A screen reader announces **Use Astra**. GPT 6.3 Astra is Chat’s most powerful model for advanced and complex tasks. It uses high reasoning for that message only. Hover over the Astra button to see its rate of four times Sol’s Qokens per token.
+
+When using **Luna** or **Terra**, select **Reason** to send the message with high reasoning on that model. On compact layouts, look for the graduation cap icon.
+
+On your first use with each account in a browser, review the rate and choose **Send with Astra** to confirm. Chat asks again if the rate changes or you clear the browser’s storage. After you confirm, selecting the icon or pressing **Ctrl+Enter** while Chat is idle sends directly with Astra.
+
+Your next regular **Send** uses Sol again. Regular **Send** defaults to medium reasoning on **Terra 6.1** and **Sol 6.2**.
+
+### Qokens per 1,000 tokens
+
+| Model used | Qokens per 1,000 tokens |
+| --- | --- |
+| Luna 6 | Fresh input **0.0007**<br />Standard output **0.0035**<br />Reasoning **0.002625** |
+| Terra 6.1 | Fresh input **0.007**<br />Standard output **0.035**<br />Reasoning **0.02625** |
+| Sol 6.2 | Fresh input **0.014**<br />Standard output **0.070**<br />Reasoning **0.0525** |
+| Astra 6.3 | Fresh input **0.056**<br />Standard output **0.280**<br />Reasoning **0.210** |
+
+**Fresh input** is new material sent with the request. Earlier conversation included with the request uses half the fresh input rate. **Standard output** includes the visible answer. **Reasoning** covers tokens the model uses to work through the request. The reasoning rates in the table already include the 25% credit.
+
+### Worked example
+
+Suppose one message uses 1,000 fresh input tokens, 8,000 history tokens, 1,000 visible output tokens, and 4,000 reasoning tokens. The history contributes the same amount as 4,000 fresh input tokens, so this example uses the fresh input rate for the equivalent of 5,000 input tokens.
+
+| Model used | Qokens for the example |
+| --- | ---: |
+| Luna 6 | 0.0175 |
+| Terra 6.1 | 0.175 |
+| Sol 6.2 | 0.350 |
+| Astra 6.3 | 1.400 |
+
+This comparison uses the same token counts for each model. Actual usage varies with the length of the request and answer, the amount of history included, and the reasoning used. Tool calls can add processing, and credits can reduce usage for qualifying backend text work.
+
 ## Read usage
 
 The page shows total and extra Qokens used in the current cycle, along with usage by app and team. Where included Qokens are shown, they represent the amount available to the organisation for the cycle. Extra Qokens are usage above that included amount.
