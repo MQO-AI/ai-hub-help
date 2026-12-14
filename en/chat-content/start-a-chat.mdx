@@ -11,7 +11,7 @@ Review its answers and check important facts before using them.
 
 The Chats pane holds recent conversations and folders. Select **New Chat** there to start a separate conversation. The main area shows the selected chat, with its model and chat actions above the conversation and the message box below it. On a phone, open **Tools** to reach chat actions.
 
-The message box is where you write a request, attach an image, or insert a Quick Prompt. The conversation above it contains your messages and the A.I.'s responses. Actions beneath a response let you work with that individual response.
+The message box is where you write a request, attach an image, or insert a Quick Prompt. The conversation above it contains your messages and the A.I.'s responses. Actions beneath a response let you work with that individual response. See [Download a saved answer](./create-document-from-chat#download-a-saved-answer).
 
 ## Start a conversation
 
@@ -26,11 +26,23 @@ The model is fixed after the conversation has started. To use another model, sta
 
 ## Ask for more reasoning
 
-Select **Reason**, or press Ctrl+Enter, to use higher reasoning for one message. Reasoning can take longer. Shift+Enter adds a new line without sending.
+With Luna or Terra, select **Reason** to use higher reasoning for one message. With Sol, select **Astra** beside **Send** to use Astra for one message. On a narrow screen, look for the graduation cap for Reason or the cap with a plus for Astra. You can also press Ctrl+Enter while Chat is idle. Shift+Enter adds a new line without sending.
 
 While an answer is being generated, type a correction and select **Steer**, or press Ctrl+Enter, to redirect it. Select **Stop** to stop generation and keep the partial answer.
 
 For a longer-running Analysis Chat, **Chat settings** also offers **Use Reason by default**. Save that setting to use Reason when sending messages in that conversation.
+
+## Respond to a web search request
+
+If Chat asks to search the web, choose how it should continue with your request. The buttons depend on which model will handle the reply.
+
+| When Chat will use | Allow the web search | Continue without a web search |
+| --- | --- | --- |
+| Sol | **Search with Sol** | **Use Sol without searching** |
+| Astra | **Search with Astra** | **Use Astra without searching** |
+| Luna or Terra | **Yes, search the web** | **No thanks, just respond** |
+
+Astra appears when the pending request was made using Astra in a Sol chat. Either Astra choice uses Astra for that reply at four times Sol’s Qokens per token. If a first-use confirmation appears, review the rate before continuing. **Cancel** leaves the request pending. Your next regular **Send** uses Sol again. [Chat model usage and rates](../access-admin/understand-qokens-and-limits#chat-model-usage)
 
 ## Add background or files
 
@@ -40,6 +52,6 @@ To ask questions about files, choose **Upload files and start** to prepare an [A
 
 ## Find your work
 
-Use the Chats pane to reopen or search conversations. Search can match chat titles and message text. Open **Chat settings** from the chat actions to place a conversation in a folder or create a folder.
+Use the Chats pane to reopen or search conversations. See [Search your chats](./find-and-organise-chats#search-your-chats). Open **Chat settings** from the chat actions to place a conversation in a folder or create a folder.
 
 If a message cannot be sent, check whether the chat is still opening, files are processing, or an image upload needs attention. Wait for processing to finish. If an analysis file failed, open **Analysis settings**, remove the failed file, and add it again before sending. For a failed image attachment, use **Retry upload** or **Remove image**.
